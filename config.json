@@ -1,0 +1,19 @@
+{
+  "base_url": "https://quotes.toscrape.com",
+  "login_path": "/login",
+  "username": "demo_user",
+  "password": "demo_pass",
+  "pages": [
+    "/page/1/",
+    "/page/2/",
+    "/page/3/",
+    "/page/4/",
+    "/page/5/",
+    "/page/999/",
+    "/tag/love/",
+    "/tag/books/"
+  ],
+  "page_timeout_ms": 15000,
+  "max_retries_per_page": 2,
+  "max_browser_restarts": 5
+}
